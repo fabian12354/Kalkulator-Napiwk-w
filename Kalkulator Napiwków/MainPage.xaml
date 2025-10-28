@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            x:Class="Kalkulator_Napiwków.MainPage"
+            Title="Kalkulator Napiwków"
+            BackgroundColor="#F5F5F5">
+    <VerticalStackLayout Spacing="0">
+        <Label
+           Text="kalkulator napiwkow" 
+            FontSize="28"
+            FontAttributes="Bold"
+            TextColor="White"
+            BackgroundColor="#2196F3"
+            Padding="20"
+            HorizontalTextAlignment="Center"/>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="Kwota rachunku" FontSize="16" />
+            <Entry
+                x:Name="Kwota"
+                Placeholder="Wpisz kwote"
+                Keyboard="Numeric"/>
+            <Label Text="Procent napiwku: " FontSize="16" />
+            <Slider
+               x:Name="slider"
+                Minimum="0"
+                Maximum="30"
+                Value="15" 
+                ValueChanged="OnSliderValueChanged"/>
+            <Label
+              x:Name="wyswietl"
+                Text="15%"
+                HorizontalOptions="Center"
+                FontSize="18"
+                FontAttributes="Bold"/>
+            <Button
+                x:Name="przycisk"
+                Text="Oblicz napiwek"
+                BackgroundColor="#4Caf50"
+                TextColor="White"
+                FontAttributes="Bold"
+                Clicked="OnCalculateClicked"/>
+            <Label
+               x:Name="napiwek"
+                FontSize="20"
+                FontAttributes="Bold"
+                TextColor="#1976D2"
+                HorizontalOptions="Center"/>
+            <Label
+               x:Name="wynik"
+               Text=""
+               FontSize="20"
+               FontAttributes="Bold"
+               TextColor="#1976D2"
+               HorizontalOptions="Center" />
+            <Button
+               x:Name="przycisk1"
+               Text="Wyczyść"
+               BackgroundColor="#FF9800"
+               TextColor="White"
+               
+               FontAttributes="Bold"
+               Clicked="OnClearClicked" />
+        </VerticalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>
